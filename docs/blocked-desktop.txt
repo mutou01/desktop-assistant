@@ -1,0 +1,16 @@
+display_policy=visible fixture (fullscreen detection tested separately)
+desktop=3840x2160 screens=1
+menu_ms=14
+menu_ms=10
+menu_ms=9
+menu_ms=8
+menu_ms=6
+capture_ms=142
+capture_ms=102
+capture_ms=104
+capture_ms=102
+capture_ms=98
+cpu_one_core_pct=0.650283
+cpu_system_pct=0.0325142
+working_set_MiB=76.6445
+PASS

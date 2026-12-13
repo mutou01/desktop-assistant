@@ -1,0 +1,7 @@
+mode=blocked
+outbound_block=checks.exe
+outbound_block=desktop_check.exe
+outbound_block=Mochi.exe
+startup=PASS behavior=PASS
+process=desktop_check samples=22 tcp=0 udp=0 exit=0
+remaining_test_rules=0
